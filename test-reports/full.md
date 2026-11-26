@@ -1,6 +1,6 @@
 # Test report: haiccing/base-package-warm-boot
 
-The package passed its `full` set: all 14 units, 121 of 121 tests and 809 of 809 asserts.
+The package passed its `full` set: all 14 units, 121 of 121 tests and 810 of 810 asserts.
 
 | | |
 |---|---|
@@ -9,10 +9,10 @@ The package passed its `full` set: all 14 units, 121 of 121 tests and 809 of 809
 | Result | passed |
 | Units | 14 of 14 passed |
 | Tests | 121 of 121 passed |
-| Asserts | 809 of 809 passed |
-| Run | 2026-11-26 11:05 UTC |
+| Asserts | 810 of 810 passed |
+| Run | 2026-11-26 23:15 UTC |
 | Bare | v1.36.0 |
-| Content | `268a4cb72bdf96afa2cbaf2d01b8c0511e9f56ff30f856eb3f92918b1af4dad1` |
+| Content | `8ffc0175edd0070575677d07ff9b89920b46fd3ab8798b1c4eb87f41068aad57` |
 
 ## Units
 
@@ -23,8 +23,8 @@ The package passed its `full` set: all 14 units, 121 of 121 tests and 809 of 809
 | `/test/code` | passed | 1 of 1 | 2 of 2 |
 | `/test/mrepo` | passed | 1 of 1 | 1 of 1 |
 | `/test/package` | passed | 1 of 1 | 1 of 1 |
-| `/test/modules/pear-full-square/mrepo-base-info` | passed | 11 of 11 | 92 of 92 |
-| `/test/modules/pear-full-square/mrepo-base-warm-boot` | passed | 4 of 4 | 32 of 32 |
+| `/test/modules/pear-full-square/mrepo-base-info` | passed | 11 of 11 | 94 of 94 |
+| `/test/modules/pear-full-square/mrepo-base-warm-boot` | passed | 4 of 4 | 31 of 31 |
 | `/test/modules/pear-full-square/mycelium-container-document` | passed | 6 of 6 | 42 of 42 |
 | `/test/modules/pear-full-square/mycelium-uri` | passed | 22 of 22 | 217 of 217 |
 | `/test/modules/pear-full-square/mycelium-value-avro` | passed | 8 of 8 | 57 of 57 |

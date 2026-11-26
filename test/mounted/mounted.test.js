@@ -14,7 +14,7 @@ import * as mounted from '../../protocol.js'
 
 const P = 'warm-boot'
 // An execution as an action sees it: its work folder, its log, its steps.
-const execution = work => ({ runtime: { work }, log: function (level, event, data = {}) { (this.entries ??= []).push({ level, event, ...data }) }, step: async (event, data, fn) => fn() })
+const execution = work => ({ runtime: { work }, log: function (level, event, line) { if (typeof line !== 'string') throw new Error('not a log entry: a line'); (this.entries ??= []).push({ level, event, line }) }, step: async function (event, line, fn) { const r = await fn(); (this.entries ??= []).push({ level: 'verbose', event, line: typeof line === 'function' ? line(r) : line }); return r } })
 const ran = new Set()
 // an action that wrote into the execution's log as it ran: every one must
 const logged = new Set()
@@ -56,11 +56,11 @@ test('prepare, types, mrepos: a placed package\'s type file into the types folde
     mkdirSync(join(work, 'mrepos', 'boot', '.git'), { recursive: true })
     const exec = execution(work)
     const first = await act('prepare', exec, { protocol: P, action: 'prepare', uri: ['.'] })
-    t.alike([first.prepared, first.packages, first.types.files, first.types.added, first.types.changed, first.mrepos.found], [true, 1, 1, 1, 0, 1], 'the package placed, its type file written; the boot mrepo\'s folder there')
-    t.is((await act('prepare', exec, { protocol: P, action: 'prepare', uri: ['.'] })).types.added, 0, 'again: nothing added')
-    t.alike(await act('types', exec, { protocol: P, action: 'types', uri: ['main', '.'] }), [{ uri: 'haiccing/base/answer' }], 'every type, by URI')
-    t.alike(await act('types', exec, { protocol: P, action: 'types', uri: ['main', 'haiccing/base/answer'] }), [{ uri: 'haiccing/base/answer', schema: answer }], 'one by its URI: its JSON as it is')
-    t.alike(await act('mrepos', exec, { protocol: P, action: 'mrepos', uri: ['.'] }), [{ uri: 'local/boot', folder: 'boot' }], 'the mrepos by their folders')
+    t.ok(/: 1 type files of 1 packages in the store, 1 added, 0 changed\.$/.test(first.split('\n')[1]), `prepare: the type file written where the registry is, said: ${first.split('\n')[1]}`)
+    t.ok((await act('prepare', exec, { protocol: P, action: 'prepare', uri: ['.'] })).includes(', 0 added, 0 changed.'), 'again: nothing added')
+    t.is((await act('types', exec, { protocol: P, action: 'types', uri: ['main', '.'] })).split('\n')[1], 'haiccing/base/answer', 'every type, by URI')
+    t.alike(JSON.parse((await act('types', exec, { protocol: P, action: 'types', uri: ['main', 'haiccing/base/answer'] })).message.split('\n').slice(2).join('\n')), answer, 'one by its URI: its schema as it is stored')
+    t.is((await act('mrepos', exec, { protocol: P, action: 'mrepos', uri: ['.'] })).split('\n')[1], 'local/boot, in boot.', 'the mrepos by their folders')
   } finally { rmSync(work, { recursive: true, force: true }) }
 })
 
