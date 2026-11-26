@@ -1,0 +1,8 @@
+{
+  "description": "The package where it is deployed: run in a running mrepo (runtime run), the install's folders checked and what that mrepo made of it.",
+  "tests": [
+    "folders-in-situ",
+    "info-in-situ",
+    "mrepo-in-situ"
+  ]
+}

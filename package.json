@@ -1,0 +1,20 @@
+{
+  "name": "base-package-warm-boot",
+  "description": "Package: the warm-boot protocol, an install's folder-based data and the access to it, schema-less: the types its placed packages carry, its mrepos; what the registries are started from.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "main": "main.js",
+  "modules": [
+    "pear-full-square/mrepo-base-warm-boot",
+    "pear-full-square/mrepo-base-info",
+    "pear-full-square/pkgm-base-check"
+  ],
+  "template": {
+    "repository": "haiccing/base-docs-package",
+    "commit": "4b50b9419a61e86dfba09d2aec36565e81d0a458"
+  },
+  "scripts": {
+    "test": "bare test/run.js"
+  }
+}

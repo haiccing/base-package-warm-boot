@@ -1,0 +1,3 @@
+# boot: run by the runtime as it starts, a line a command: the activations only
+protocol/activate . runtime
+protocol/activate . warm-boot
