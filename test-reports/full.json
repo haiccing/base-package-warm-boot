@@ -1,8 +1,8 @@
 {
   "package": "haiccing/base-package-warm-boot",
-  "content": "8ffc0175edd0070575677d07ff9b89920b46fd3ab8798b1c4eb87f41068aad57",
+  "content": "6332eb9a7e6e6ec4f54da9f409142297d5275fe41913c062d54ae58fa4574871",
   "bare": "v1.36.0",
-  "date": "2026-11-26T23:15:44.406Z",
+  "date": "2026-11-27T12:19:24.654Z",
   "set": "full",
   "ok": true,
   "units": [
@@ -14,8 +14,8 @@
         "total": 4
       },
       "asserts": {
-        "passed": 23,
-        "total": 23
+        "passed": 13,
+        "total": 13
       },
       "failures": []
     },
@@ -79,8 +79,8 @@
         "total": 11
       },
       "asserts": {
-        "passed": 94,
-        "total": 94
+        "passed": 93,
+        "total": 93
       },
       "failures": []
     },
@@ -88,12 +88,12 @@
       "unit": "/test/modules/pear-full-square/mrepo-base-warm-boot",
       "ok": true,
       "tests": {
-        "passed": 4,
-        "total": 4
+        "passed": 1,
+        "total": 1
       },
       "asserts": {
-        "passed": 31,
-        "total": 31
+        "passed": 4,
+        "total": 4
       },
       "failures": []
     },
@@ -179,12 +179,12 @@
       "unit": "/test/modules/pear-full-square/pkgm-base-check",
       "ok": true,
       "tests": {
-        "passed": 27,
-        "total": 27
+        "passed": 28,
+        "total": 28
       },
       "asserts": {
-        "passed": 94,
-        "total": 94
+        "passed": 98,
+        "total": 98
       },
       "failures": []
     }
