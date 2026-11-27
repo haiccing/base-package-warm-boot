@@ -1,0 +1,7 @@
+# step: the install's mrepos, by their folders
+. warm-boot/mrepos
+# expect: local/boot, in boot.
+# expect: local/avro-registry, in local/avro-registry.
+# step: its validation tests, run in the boot mrepo
+. runtime/run . packages/haiccing/base-package-warm-boot/test/validate-in-situ
+# expect: Passed: /test/validate-in-situ

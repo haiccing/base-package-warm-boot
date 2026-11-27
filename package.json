@@ -1,6 +1,6 @@
 {
   "name": "base-package-warm-boot",
-  "description": "Package: the warm-boot protocol, an install's folder-based data and the access to it, schema-less: the types its placed packages carry, its mrepos; what the registries are started from.",
+  "description": "Package: the warm-boot protocol, an install's folder-based data read, schema-less: its mrepos, by their folders; what the mrepo registry is started from.",
   "private": true,
   "license": "MIT",
   "type": "module",
