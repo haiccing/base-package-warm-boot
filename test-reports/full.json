@@ -1,8 +1,8 @@
 {
   "package": "haiccing/base-package-warm-boot",
-  "content": "661f9a76ad983db4783b5809d7a7cfc13c0886e10251f9e00b56f370042e4ffb",
+  "content": "1a536116281d2c75bd8e0d08a1f379b9a4ab131aa1cbf6d6841b04313785b893",
   "bare": "v1.36.0",
-  "date": "2026-11-28T08:30:46.919Z",
+  "date": "2026-11-28T21:07:02.119Z",
   "set": "full",
   "ok": true,
   "units": [
@@ -144,8 +144,8 @@
         "total": 28
       },
       "asserts": {
-        "passed": 98,
-        "total": 98
+        "passed": 101,
+        "total": 101
       },
       "failures": []
     }

@@ -1,6 +1,6 @@
 # Test report: haiccing/base-package-warm-boot
 
-The package passed its `full` set: all 11 units, 104 of 104 tests and 673 of 673 asserts.
+The package passed its `full` set: all 11 units, 104 of 104 tests and 676 of 676 asserts.
 
 | | |
 |---|---|
@@ -9,10 +9,10 @@ The package passed its `full` set: all 11 units, 104 of 104 tests and 673 of 673
 | Result | passed |
 | Units | 11 of 11 passed |
 | Tests | 104 of 104 passed |
-| Asserts | 673 of 673 passed |
-| Run | 2026-11-28 08:30 UTC |
+| Asserts | 676 of 676 passed |
+| Run | 2026-11-28 21:07 UTC |
 | Bare | v1.36.0 |
-| Content | `661f9a76ad983db4783b5809d7a7cfc13c0886e10251f9e00b56f370042e4ffb` |
+| Content | `1a536116281d2c75bd8e0d08a1f379b9a4ab131aa1cbf6d6841b04313785b893` |
 
 ## Units
 
@@ -28,6 +28,6 @@ The package passed its `full` set: all 11 units, 104 of 104 tests and 673 of 673
 | `/test/modules/pear-full-square/mycelium-uri` | passed | 22 of 22 | 217 of 217 |
 | `/test/modules/pear-full-square/mycelium-xpath` | passed | 22 of 22 | 152 of 152 |
 | `/test/modules/pear-full-square/mycelium-xpath-physical` | passed | 12 of 12 | 91 of 91 |
-| `/test/modules/pear-full-square/pkgm-base-check` | passed | 28 of 28 | 98 of 98 |
+| `/test/modules/pear-full-square/pkgm-base-check` | passed | 28 of 28 | 101 of 101 |
 
 Written by the package's pre-release from `full.json`, beside it. The content is the hash of the bundle that was tested, its test reports left out.
