@@ -28,6 +28,16 @@ The `warm-boot` protocol's, in `protocol.js`; no state, no default action.
 |---|---|---|
 | `mrepos` | the mrepo itself (`.`) | none |
 
+## Design
+
+- **Schema-less** (the human, 2026-11-26: "a warm boot process/component
+  that does not use schema and puts the folder based stuff in place and
+  provides sufficient 'folder based' access functionality to boot-start
+  the proper schema registry"): first the type files and a skeleton
+  registry as folders too; those went with the skeleton (2026-11-27:
+  nothing in place is needed to start a runtime); what is left is the
+  install's mrepos read from their folders, for the mrepo registry.
+
 ## Package
 
 - `protocol.js`: the `warm-boot` protocol, its config and its action,
