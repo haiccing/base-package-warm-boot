@@ -14,6 +14,9 @@ The warm-boot package's part of an mrepo's structure: its list and its boot hook
 ## Runtime config
 
 The hook is runtime config: laid in only when this package is the one
-deployed, the last of its own list; so is its link to the schema
-registry (`avro/registry/link.json`, `{ "uri": "local/avro-registry" }`). Linked into another package's list
+deployed, the last of its own list (one record as it is laid, the
+hooks topic's); so are its link to the schema registry
+(`avro/registry/link/first.json`, a laid record of a `link`, `{ "uri":
+"local/avro-registry" }`) and its links' index (`links/first.json`, a
+laid record of a `link-index`, its registry link in it). Linked into another package's list
 (the boot's), it is not laid in, and that package states its own.
