@@ -1,5 +1,5 @@
 // base-package-warm-boot's protocol: warm-boot, an install's folder-based
-// data read, schema-less. Linked into the boot mrepo, its config is loaded
+// data read, needing no registry. Linked into the boot mrepo, its config is loaded
 // by the runtime and its action run. The config is the package's; the work
 // is mrepo-base-warm-boot's.
 import { mrepos } from './modules/pear-full-square/mrepo-base-warm-boot/index.js'
