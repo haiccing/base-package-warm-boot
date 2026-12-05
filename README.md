@@ -1,6 +1,6 @@
 # base-package-warm-boot
 
-The warm-boot protocol: an install's folder-based data read, schema-less.
+The warm-boot protocol: an install's folder-based data read, needing no registry.
 
 What an install holds in plain folders, needing nothing running and no
 schema: its mrepos, a folder each. `mrepos` reads them. A package for
@@ -30,9 +30,12 @@ The `warm-boot` protocol's, in `protocol.js`; no state, no default action.
 
 ## Design
 
-- **Schema-less** (the human, 2026-11-26: "a warm boot process/component
-  that does not use schema and puts the folder based stuff in place and
-  provides sufficient 'folder based' access functionality to boot-start
+- **Folders, no registry**: a protocol of the boot mrepo's runtime,
+  reading the mrepo registry's folder form, which its component is
+  expected to start from (`base-docs-haicc`, `boot/`, Build time, 1; the
+  human, 2026-11-26: "a warm boot process/component that does not use
+  schema and puts the folder based stuff in place and provides
+  sufficient 'folder based' access functionality to boot-start
   the proper schema registry"): first the type files and a skeleton
   registry as folders too; those went with the skeleton (2026-11-27:
   nothing in place is needed to start a runtime); what is left is the

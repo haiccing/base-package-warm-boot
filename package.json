@@ -1,6 +1,6 @@
 {
   "name": "base-package-warm-boot",
-  "description": "Package: the warm-boot protocol, an install's folder-based data read, schema-less: its mrepos, by their folders; what the mrepo registry is started from.",
+  "description": "Package: the warm-boot protocol, an install's folder-based data read, needing no registry: its mrepos, by their folders; what the mrepo registry is started from.",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -9,6 +9,9 @@
     "pear-full-square/mrepo-base-warm-boot",
     "pear-full-square/mrepo-base-info",
     "pear-full-square/pkgm-base-check"
+  ],
+  "principal": [
+    "pear-full-square/mrepo-base-warm-boot"
   ],
   "template": {
     "repository": "haiccing/base-docs-package",
